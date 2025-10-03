@@ -1,0 +1,42 @@
+.header {
+  background: darkblue;
+  color: white;
+  text-align: center;
+  padding: 15px;
+}
+.footer{
+  background: hwb(0 99% 1%);
+  color: #180404;
+  text-align: center;
+padding: 15px;
+}
+.navbar {
+  display: flex;
+  justify-content: space-around;
+  background: darkblue;
+  padding: 10px;
+}
+.navbar a {
+  color: white;
+  text-decoration: none;
+  padding: 5px 10px;
+}
+.navbar a:hover {
+  background: #555;
+}
+
+.content-wrapper {
+  display: row;
+  margin: 10px;
+}
+.main-content {
+  flex: 4;
+  background: #f9f9f9;
+  padding: 10px;
+  margin-right: 10px;
+}
+.sidebar {
+  flex: 1;
+  background: #dff0d8;
+  padding: 15px;
+}
